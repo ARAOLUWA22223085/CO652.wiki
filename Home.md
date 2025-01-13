@@ -5,6 +5,7 @@
 ***
 Its function is to present the user with the list of symptoms that are currently stored in the system that it is capable of diagnosing.
 In order to improve this part of the system in future, the integration of NLP to just convert user input into simple terms capable of being interepreted by the system would be the next step as it would remove the need fpr a specified list of terms and rather allow for more easy communication between user and system making it far more accessible.
+***
 
 ## Input of Exact symptoms and output
 ![image](https://github.com/user-attachments/assets/8d95de75-5a61-482f-b6ce-a22922762ffc)
